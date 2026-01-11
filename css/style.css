@@ -1,0 +1,186 @@
+{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+}
+
+.navigasi {
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 70px;
+    color: #ffffff;
+    position: absolute;
+}
+
+.logo {
+    float: left;
+    padding-top: 0px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+}
+
+.menu {
+    margin-left: 780px;
+    padding-top: 15px;
+}
+
+.menu ul li{
+    list-style: none;
+    display: inline-block;
+    margin-right: 40px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.menu ul li a:hover {
+    color: rgb(92, 92, 92);
+    font-style: italic
+}
+
+.banner {
+    background-color: rgb(69, 69, 69);
+    height: 600px;
+    text-align: center;
+    color: #fff;
+}
+
+.banner img{
+    border-radius: 100px;
+    height: 200px;
+    border: 6px solid white;
+    margin-top: 100px;
+    margin-right: 100px;
+
+}
+
+.banner h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.banner button {
+    margin-top: 60px;
+    padding: 10px;
+    width: 400px;
+    border-radius: 50px;
+    border: none;
+}
+
+.banner button:hover {
+    background-color: rgb(49, 49, 49);
+    border: 1px solid white;
+    color: #fff;
+}
+
+h1 span:before {
+    content:'';
+    animation: gerak infinite 8s ease;
+    transform: translateY(-50);
+    color: #b7b7b7;
+    font-style: italic;
+    font-size: 70px;
+}
+
+@keyframes gerak {
+    0% {
+        content: 'SELAMAT DATANG';
+    }
+    50% {
+        content: 'NAMA SAYA FARHAN';
+    }
+    100% {
+        content: 'WELCOME';'
+    }
+}
+
+.box-medsos {
+    text-align: center;
+    color: rgb(0, 0, 0);
+    margin-top: -100px;
+    margin-bottom: 70px;
+    align-content: center;
+    background-color: #ffffff;
+}
+
+.box-ins {
+    display: inline-block;
+    color: black;
+}
+
+.box-tt {
+    display: inline-block;
+    color: black;
+}
+
+.box-yt {
+    display: inline-block;
+    color: black;
+}
+
+.box-ins, .box-tt, .box-yt {
+    width: 200px;
+    height: 190px;
+    color: rgb(0, 0, 0);
+    background-color: #f0f0f0;
+    float: left;
+}
+
+.box-ins, .box-tt, .box-yt {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 10px 16px;
+    margin: 20px 156px 160px 30px;
+}
+
+.box-ins:hover, .box-tt:hover, .box-yt:hover {
+    background-color: rgb(69, 69, 69);
+    color: #ffffff;
+}
+
+.box-ins button, .box-tt button, .box-yt button {
+    background-color: #e4e4e4;
+    border: 1px #f0f0f0;
+    color: #ffffff;
+}
+
+.hiasan {
+    margin-top: -20px;
+    padding: -10px;
+}
+
+.soft {
+    text-align: center;
+    background-color: #454545;
+    margin-top: -30px;
+    margin-bottom: 90px;
+    color: rgb(255, 255, 255);
+    align-content: center;
+}
+
+.teamwork, .responsibility, .confidence {
+    width: 280px;
+    height: 320px;
+}
+
+.teamwork, .responsibility, .confidence {
+    display: inline-block;
+    color: #000000;
+    background-color: white;
+    margin-top: 30px;
+    margin-bottom: 7px;
+    margin: 38px;
+}
+
+.teamwork, .responsibility, .confidence {
+    text-align: center;
+    padding: 25px 30px;
+    align-content: center;
+    float: left;
+}
+
+.copyright {
+    margin-top: 90px;
+}
